@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+backend/var/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Tooling / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tsbuildinfo
+.idea/
+.vscode/
+.history/
+*.bak
+*.orig
+*.rej
+swp/
+*.swp
