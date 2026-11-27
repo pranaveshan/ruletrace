@@ -35,6 +35,9 @@ include = ["app*"]
 [tool.pytest.ini_options]
 minversion = "8.0"
 testpaths = ["tests"]
+# Tests import `tests.pdf_factory` and `evals.harness`; keep the project root on
+# sys.path so the console-script runner in CI behaves like `python -m pytest`.
+pythonpath = ["."]
 addopts = "-ra --strict-markers --strict-config"
 markers = [
   "integration: requires a running PostgreSQL and Redis (skipped by default)",
